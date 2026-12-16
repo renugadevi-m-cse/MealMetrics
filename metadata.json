@@ -1,0 +1,6 @@
+{
+  "name": "Smart Canteen Food Waste Planner",
+  "description": "Demand forecasting, stock-out censoring analysis, food-safety preparation planning, and waste cost simulation for canteen operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
